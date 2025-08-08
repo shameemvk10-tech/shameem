@@ -1,0 +1,4 @@
+{
+  "name": "3D Motorbike Racing Game",
+  "description": "A thrilling 3D motorbike racing game built with React, Three.js, and Cannon.js. Navigate a complex track, avoid obstacles, and race against the clock. Control your bike with keyboard inputs and watch your speed and lap times on the UI."
+}
